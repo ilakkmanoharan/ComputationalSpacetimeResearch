@@ -10,6 +10,9 @@ This repository consolidates the public research archive from the original CSBAD
 
 ## Research areas
 
+- [Complete theory overview](THEORY.md) · [Master roadmap](ROADMAP.md) · [All eight research-area roadmaps](ROADMAP.md#research-area-directory).
+- [Historical lemma/Lean register](roadmap/LEMMA_REGISTER.md) · [Open hypotheses](roadmap/OPEN_HYPOTHESES.md).
+
 - 01–08: [Foundational CSBAD](theory/CSBAD/README.md).
 - 03: Graph interactions, causal order, emergent Lorentzian geometry and curvature.
 - 04: Information preservation, dynamic horizons, quantum channels and operational recovery.

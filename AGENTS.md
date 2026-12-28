@@ -19,3 +19,11 @@ Check eligibility, scope, author rights/attestations, originality, existing reco
 ## Definition of done
 
 Complete the manuscript and verification, update applicable repositories and backups, confirm exact PR and publication/verification receipts, monitor status, and record open hypotheses and the next decisive research objective. Backup sync is a mandatory part of completion; verify the tree/commit comparison without paying for CI. Keep all canonical file paths and stage-level checksum manifests intact.
+
+## Theory, research areas and roadmap maintenance
+
+Maintain [THEORY.md](THEORY.md), [ROADMAP.md](ROADMAP.md), the eight research-area roadmaps, the named lemma register and open-hypothesis index. Organize theory → one or more research areas → research questions/focal mathematical lemmas → atomic reductions → numbered hypotheses → Lean proofs where possible. Keep one standalone paper and one non-draft review-ready batch PR per newly established focal lemma per applicable repository; multiple hypotheses supporting the same focal lemma remain modular parts of that batch. Historical imports are not duplicated as new submissions. Record unresolved hypotheses and exact dependencies, not fabricated proof status.
+
+For eligible SciLayer publication, use direct GitHub publication followed by verified production deployment and article/PDF receipt. Preserve draft/peer review/DOI status accurately and proceed with other eligible venues when one is blocked. Record specific blockers and next actions. For upstream parent/child submissions, use official batching only, confirm target assignment and exact eligibility, avoid duplicates, and preserve verified downstream work immediately in stacked owner-fork PRs (draft only where the pending-parent review workflow requires it); when eligible, rerun verification and submit using the upstream rules. Record precise verification timestamp, source commit, paper/DOI where assigned and dependency links. No private provenance should be newly exposed to the public archive.
+
+Maintain zero-overage policy: use eligible free public runners or authorized local/self-hosted verification, do not duplicate expensive verification in backups, use toolchain/dependency caches, and prefer proof-source-change triggers; do not change credentials, billing, permissions or CI configuration without authorization.

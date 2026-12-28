@@ -53,3 +53,13 @@ The historical source trees were copied from the public [ilak-conjectures archiv
 - [CSBAD-04E](https://github.com/ilakkmanoharan/ilak-conjectures/tree/a3a168433b076ba38be2d69248a165b20865d4be/theory/CSBAD-04E) — source tree `3342637632c04ac3eac87765ea831a70bfd1657b`, 20 files; [local audit](theory/CSBAD-04E/LEAN_AUDIT.md).
 
 The original stage-level SHA256SUMS files describe the release packet at its publication time; supplemental receipts may be newer. An imported source-tree SHA includes the supplemental files and is distinct from the original release-manuscript hash.
+
+## Roadmap organization
+
+- [Theory and eight area descriptions](THEORY.md)
+- [Master roadmap and chronological workstreams](ROADMAP.md)
+- [Lemma/Lean source register](roadmap/LEMMA_REGISTER.md)
+- [Historical open hypotheses register](roadmap/OPEN_HYPOTHESES.md)
+- Individual research areas: [CSBAD-01](roadmap/CSBAD-01.md) · [CSBAD-02](roadmap/CSBAD-02.md) · [CSBAD-03](roadmap/CSBAD-03.md) · [CSBAD-04](roadmap/CSBAD-04.md) · [CSBAD-05](roadmap/CSBAD-05.md) · [CSBAD-06](roadmap/CSBAD-06.md) · [CSBAD-07](roadmap/CSBAD-07.md) · [CSBAD-08](roadmap/CSBAD-08.md).
+
+Historical papers and verification logs are unchanged; these documents add navigation and future research targets only.

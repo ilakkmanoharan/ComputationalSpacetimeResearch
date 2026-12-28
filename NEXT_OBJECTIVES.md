@@ -22,3 +22,7 @@ The A–E stage papers are archived. None proves an independently gravitating co
 - Separate global unitary preservation, inaccessible correlations and irreversible loss relative to a mathematically defined channel.
 
 See the open-problem and conjecture files in each stage, particularly the three E papers, for exact assumptions and remaining proof obligations.
+
+## Full roadmap and research area inventory
+
+See [master roadmap](ROADMAP.md) for proposed next F-stage workstreams, [theory overview](THEORY.md) for all eight research areas, [historical named lemma register](roadmap/LEMMA_REGISTER.md), and [open hypotheses register](roadmap/OPEN_HYPOTHESES.md). Each of the five previously foundational-only areas also has its own roadmap. These are research plans, not announcements of new results.
