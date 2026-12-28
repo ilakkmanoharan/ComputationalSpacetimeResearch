@@ -1,0 +1,5 @@
+# Private backup synchronization protocol
+
+Primary: `ilakkmanoharan/ComputationalSpacetimeResearch` (public). Companion: `ilakkmanoharan/ComputationalSpacetimeResearch-backup` (private). This file describes the intended maintenance procedure; it is not evidence that any future replication has occurred.
+
+A backup must contain the same authorized primary archive and verify the default-branch commit/tree IDs against the source. Preserve commit history where the chosen replication mechanism supports it. For any future change, synchronize the same accepted paper batch and supporting files to the companion backup, without deleting unrelated history or forcing a branch update. Compare tree SHA and file inventory; record actual source and destination commit SHAs in a dated receipt. Check visibility before each sync. Do not duplicate private-only research into the public primary, change credentials/security/billing settings, or consume paid CI minutes. No automatic workflow is assumed by this document.
