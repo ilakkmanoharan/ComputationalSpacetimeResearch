@@ -1,0 +1,30 @@
+{
+  "schema": "lemmapilot.topic.catalog.v1",
+  "theory_id": "CSBAD",
+  "priority": 3,
+  "as_of": "2026-12-29",
+  "scope": "Computational spacetime and biological agent dynamics",
+  "roadmap": "ROADMAP.md",
+  "coverage": "Initial live next-objective index grounded in the current roadmap; no fresh proof check or external receipt is claimed.",
+  "objectives": [
+    {
+      "id": "CSBAD-07F",
+      "title": "Physically realizable covariant stress-energy action and independent identifiable residual",
+      "status": "open-or-reconcile-current-evidence",
+      "next_action": "Read current exact source and PR; isolate independently meaningful hypothesis, test or prove, verify exact statement; record next action and actual official receipt only when eligible."
+    },
+    {
+      "id": "CSBAD-03F",
+      "title": "Intrinsic graph dynamics and geometric continuum convergence",
+      "status": "open-or-reconcile-current-evidence",
+      "next_action": "Read current exact source and PR; isolate independently meaningful hypothesis, test or prove, verify exact statement; record next action and actual official receipt only when eligible."
+    },
+    {
+      "id": "CSBAD-04F",
+      "title": "Geometry-dependent interacting channel recovery inequalities",
+      "status": "open-or-reconcile-current-evidence",
+      "next_action": "Read current exact source and PR; isolate independently meaningful hypothesis, test or prove, verify exact statement; record next action and actual official receipt only when eligible."
+    }
+  ],
+  "executor": "Central hourly PR Watch; preserve independent work when blocked."
+}
