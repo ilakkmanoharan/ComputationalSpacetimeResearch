@@ -58,3 +58,9 @@ Owner-directed architecture: explicit problem/concept-specific repositories own 
 ## Concept archive / execution lab separation — owner directive, 2026-12-30
 Read [repository role design](designs/REPOSITORY_ROLE.md) and [machine-readable role](designs/repository-role.json). **Role: combined.** Topic-owned research with two logical namespaces: concept catalog and lab execution. The existing repository remains canonical; do not create a new repo just for the design. Preserve old paths and role-based navigation. Use the existing verified private intake route; public main holds sanitized outputs only. This role-specific organization supersedes previous mirror/duplicate-topic ownership descriptions; it does not transfer legacy task leases or change existing upstream eligibility, atomic batching, exact Lean/axiom verification, private-release, or zero-overage gates. Preserve paths, history and real receipts. Use only the authorized existing official submission writer. Do not create a second scheduler. Migration must be read-back verified before cutover.
 <!-- concept-archive-execution-v1:end -->
+
+## Concept-family contract (2026-12-30)
+
+Maintain a concept-first book, not an everyday task queue. Publish only approved public evidence, exact statements, scoped status, citations, versions, proofs and venue receipts. Do not store raw prompts, credentials, private links or internal logs.
+
+Follow [repository role](designs/REPOSITORY_ROLE.md). Use immutable evidence, exact-conjecture identity gate, numbered objectives/reductions/hypotheses, actual Lean check, atomic batch and actual receipts. Never infer publication or proof status. Do not take leases or activate new paid workers until verified cutover.

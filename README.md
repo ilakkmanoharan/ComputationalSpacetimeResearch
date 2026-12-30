@@ -39,3 +39,7 @@ This repository consolidates the public research archive from the original CSBAD
 - [Backup and integrity protocol](BACKUP_SYNC.md)
 
 The archive preserves previously authorized public source content and original dates. Prior repository branches, PRs and publication records are not replaced, and historical imported artifacts are not rewritten. The companion private repository is ComputationalSpacetimeResearch-backup. Manuscript licensing is CC BY 4.0 where indicated; existing file-specific licensing and third-party rights remain unchanged.
+
+## Living research book
+
+[Browse chapters](chapters/README.md) · [Repository role](designs/REPOSITORY_ROLE.md)
