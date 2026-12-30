@@ -1,0 +1,57 @@
+{
+  "schema": "research-observability.v1",
+  "family": "SPACETIME",
+  "observed_at": "2026-12-30T19:38:25.276Z",
+  "coverage_complete": false,
+  "nodes": [
+    {
+      "kind": "theory",
+      "id": "CSBAD",
+      "parent": null,
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalSpacetimeResearch/blob/b4a405983d70428280c2f9ab6dd6f3e5dd420478/research/CSBAD/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "CSBAD-07F",
+      "parent": "CSBAD",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalSpacetimeResearch/blob/b4a405983d70428280c2f9ab6dd6f3e5dd420478/research/CSBAD/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "CSBAD-03F",
+      "parent": "CSBAD",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalSpacetimeResearch/blob/b4a405983d70428280c2f9ab6dd6f3e5dd420478/research/CSBAD/CATALOG.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "CSBAD-04F",
+      "parent": "CSBAD",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalSpacetimeResearch/blob/b4a405983d70428280c2f9ab6dd6f3e5dd420478/research/CSBAD/CATALOG.json",
+      "visibility": "public"
+    }
+  ],
+  "repositories": [
+    {
+      "role": "book",
+      "pr_total": 2,
+      "pr_open": 1,
+      "pr_closed": 1,
+      "search_incomplete": false,
+      "source_head": "b4a405983d70428280c2f9ab6dd6f3e5dd420478",
+      "workflow_runs_total": 0,
+      "latest_run": null,
+      "worker_enabled": null
+    }
+  ],
+  "history_metrics": {},
+  "automations": [],
+  "role": "book",
+  "visibility": "public"
+}
